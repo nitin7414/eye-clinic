@@ -1,0 +1,6 @@
+{
+  "name": "Eye Clinic Manager",
+  "description": "A comprehensive patient portal, administration dashboard, inventory tracker, and custom clinical report builder for eye clinics and ophthalmologists.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

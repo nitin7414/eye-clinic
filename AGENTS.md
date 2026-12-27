@@ -1,5 +1,8 @@
-<!-- BEGIN:nextjs-agent-rules -->
-# This is NOT the Next.js you know
+## GRAPHIFY AI CODING RULES:
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
-<!-- END:nextjs-agent-rules -->
+Read `/.graphify/README.md` for the rules and guidelines.
+Understnd graphs using `/graphify-out/graph.json` and `/graphify-out/GRAPH_REPORT.md`. And always re-run `/graphify --update .` after making any changes to the code. Don't do blind search on project files. Understand project structure and flow first and work accordingly to work efficiently and accutely.
+
+
+#Skills 
+Use all Skills/tools installed for the project to work efficiently and accutely.
